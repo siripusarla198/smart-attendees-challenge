@@ -1,0 +1,9 @@
+{
+  "name": "smart-attendees-challenge",
+  "private": true,
+  "workspaces": [
+    "apps/*",
+    "services/*",
+    "packages/*"
+  ]
+}
